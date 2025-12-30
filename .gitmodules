@@ -1,0 +1,6 @@
+[submodule "src/GRBM"]
+	path = src/GRBM
+	url = git@github.com:aditvishnu/GRBM.git
+[submodule "src/unbiased_dbm"]
+	path = src/unbiased_dbm
+	url = git@github.com:aditvishnu/unbiased_dbm.git

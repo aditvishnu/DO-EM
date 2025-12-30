@@ -1,0 +1,33 @@
+[project]
+name = "DO-EM"
+version = "0.1.0"
+description = "Code for Density Operator Expectation Maximization"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gdown>=5.2.0",
+    "pytorch-fid>=0.3.0",
+    "scipy>=1.16.3",
+    "seaborn>=0.13.2",
+    "tensorboard>=2.20.0",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+    "tqdm>=4.67.1",
+]
+
+[tool.uv]
+package = true
+
+[project.scripts]
+exact_computation = "exact_computation.__main__:main"
+exact_computation-datagen = "exact_computation.datagen:main"
+qidbm = "qidbm.__main__:main"
+qidbm-fid = "qidbm.compute_fid:main"
+qgrbm = "QGRBM.__main__:main"
+qgrbm-fid = "QGRBM.compute_fid:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
